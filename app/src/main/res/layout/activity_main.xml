@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView11"
+        android:layout_width="340dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="44dp"
+        android:text="Calculadora Decimal-Hexadeicimal"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/txtValor"
+        android:layout_width="161dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="47dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="39dp"
+        android:digits="0123456789ABCDEF"
+        android:ems="10"
+        android:inputType="text"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/swHexa"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView11"
+        tools:ignore="UnknownId" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="150dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="39dp"
+        android:text="Ingresar Valor:"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/swDecimal"
+        app:layout_constraintEnd_toStartOf="@+id/txtValor"
+        app:layout_constraintHorizontal_bias="0.777"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView11" />
+
+    <Switch
+        android:id="@+id/swHexa"
+        android:layout_width="140dp"
+        android:layout_height="46dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="46dp"
+        android:onClick="swHexa_onClick"
+        android:text="Hexadecimal"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@+id/btnTrans"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Switch
+        android:id="@+id/swDecimal"
+        android:layout_width="128dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="56dp"
+        android:layout_marginBottom="44dp"
+        android:onClick="swDecimal_onClick"
+        android:text="Decimal"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@+id/btnTrans"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="213dp"
+        android:layout_height="96dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginBottom="40dp"
+        android:contentDescription="Resultado"
+        android:text="..........."
+        android:textAlignment="center"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/textView5"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="205dp"
+        android:layout_height="29dp"
+        android:layout_marginStart="112dp"
+        android:layout_marginBottom="156dp"
+        android:text="Autor: Sergio Pazmiño"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textStyle="bold|italic"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnTrans"
+        android:layout_width="229dp"
+        android:layout_height="57dp"
+        android:layout_marginStart="92dp"
+        android:layout_marginBottom="60dp"
+        android:onClick="cmdTrans_onClick"
+        android:text="Transformar Valor"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/txtResultado"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
